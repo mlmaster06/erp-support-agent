@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.data/
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+PROJECT_SPEC.md
+CLAUDE.md
+DEMO.md
